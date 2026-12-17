@@ -1,0 +1,20 @@
+TOPIC
+    about_PoshHelper
+
+AUTHOR
+    rulasg
+
+COPYRIGHT
+    (c) rulasg. Todos los derechos reservados.
+
+SHORT DESCRIPTION
+    <Description>
+
+LONG DESCRIPTION
+    <Description>
+
+KEYWORDS
+    Powershell Testing UnitTest Module TestingHelper
+
+SEE ALSO
+    https://github.com/rulasg/TestingHelper/
